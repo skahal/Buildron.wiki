@@ -1,1 +1,1 @@
-[FAQ](far)
+[FAQ](faq)
