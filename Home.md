@@ -1,5 +1,5 @@
 # Buildron wiki
 
 * Mods
- * [Sounds](mods/sounds)
+ * [Sounds](mods-sounds)
 * [FAQ](faq)
