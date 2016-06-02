@@ -29,11 +29,11 @@ You have 5 users that trigger builds on your IC and you want to customize the so
 
 * \current
  * \giacomelli
-  * Failed.wav
-  * Success.wav
+   * Failed.wav
+   * Success.wav
  * \giusepe
-  * Failed.wav
-  * Queued.wav
+   * Failed.wav
+   * Queued.wav
  * Canceled.wav
  * Error.wav
  * Failed.wav
