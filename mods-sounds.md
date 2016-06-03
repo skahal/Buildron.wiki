@@ -25,7 +25,7 @@ If you want to change the sounds to all build users, just replace any of those a
 If you want specific sounds to play when a build is triggered by a specific user, just create a subfolder with same name of username inside the folder "current" and put your sounds inside of it.
 
 Sample:
-You have 5 users that trigger builds on your IC and you want to customize the sounds to 2 of them. The usernames of this users are giacomelli and guisepe, your "mods\sounds\current" folder will be like that:
+You have 5 users that trigger builds on your IC and you want to customize the sounds to 2 of them. The usernames of this users are giacomelli and giusepe, your "mods\sounds\current" folder will be like that:
 
 * \current
  * \giacomelli
