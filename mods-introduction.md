@@ -1,9 +1,5 @@
 # Mods
 
-* [Introduction](#introduction)
-* [ModSdk](mods/ModSdk)
-* [Creating a mod tutorial](mods/creating-a-mod)
-	
 ## Introduction
 
 Buildron support mods, in fact about everything you see or listen in Buildron is a mod. 
@@ -31,7 +27,7 @@ If you want to remove a mod, just remove it folder from "Mods" folder or add the
 When you open Buildron, you can see what mods are loaded in the left-bottom button "mods", click on it to see the mods list and change each mod preference.
 
 ### Building new mods
-If you want to create your own mod to Buildron, see our [Creating a mod tutorial](docs/creating-a-mod-tutorial.md).
+If you want to create your own mod to Buildron, see our [tutorial "Creating a mod"](mods-tutorial-creating-a-mod-tutorial).
 
 ### Mods list
 Bellow the list of known mods:
