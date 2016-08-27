@@ -10,7 +10,7 @@ You can download the latest ModSdk from our [releases page](https://github.com/s
 ### [IMod](https://github.com/skahal/Buildron/blob/feature/mods-support/src/Buildron/Buildron.ModSdk/Domain/Mods/IMod.cs)
 This is the interface that every mod should implements.
 
-### [IModContext]((https://github.com/skahal/Buildron/blob/feature/mods-support/src/Buildron/Buildron.ModSdk/Domain/Mods/IModContext.cs))
+### [IModContext](https://github.com/skahal/Buildron/blob/feature/mods-support/src/Buildron/Buildron.ModSdk/Domain/Mods/IModContext.cs)
 A facade to Buildron events and proxies.
 
 #### Events
