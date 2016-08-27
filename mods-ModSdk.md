@@ -7,11 +7,11 @@ The ModSdk is the development kit that allow developers build mods to Buildron.
 ### Download
 You can download the latest ModSdk from our [releases page](https://github.com/skahal/buildron/releases).
 
-### IMod
+### [IMod](https://github.com/skahal/Buildron/blob/feature/mods-support/src/Buildron/Buildron.ModSdk/Domain/Mods/IMod.cs)
 This is the interface that every mod should implements.
 
-### IModContext
-A facade to Buidron events and proxies.
+### [IModContext]((https://github.com/skahal/Buildron/blob/feature/mods-support/src/Buildron/Buildron.ModSdk/Domain/Mods/IModContext.cs))
+A facade to Buildron events and proxies.
 
 #### Events
 * BuildFound
