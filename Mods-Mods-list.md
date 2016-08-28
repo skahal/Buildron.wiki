@@ -13,3 +13,7 @@ Bellow the list of known mods:
 	* [UserMod](https://github.com/skahal/Buildron-Classic-Mods): each user is represented by a robot and an avatar.
 
 * [ToastyMod](https://github.com/skahal/Buildron-Mod-Samples): the Mortal Kombat "Toasty!" easter egg that can be configured to show on build success, running or failed.
+
+
+### I developed a Buildron mod, how can I add it in this list?
+Please, send me a message at [@ogiacomelli](http://twitter.com/ogiacomelli) with the link of your mod's repository.
