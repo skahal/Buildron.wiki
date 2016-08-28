@@ -392,7 +392,7 @@ Open the "Build mod" window and choose "Mac" platform, click and "Build", after 
 
 Repeat the previous steps to generate the package for Linux and Win.
 
-Let others Buildron's user know about your mod, send me a message at [@ogiacomelli](http://twitter.com/ogiacomelli). I will list your mod at [Mods list](mods-introduction#mods-list).
+Let others Buildron's user know about your mod, send me a message at [@ogiacomelli](http://twitter.com/ogiacomelli). I will list your mod at [Mods list](mods-mods-list).
 
 # That's all folks!
 Congratulations! Now you know how to build a mod to Buildron.
