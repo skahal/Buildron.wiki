@@ -2,6 +2,7 @@
 
 * Mods
 	* [Introduction](mods-introduction)
+	* [Getting started](mods-getting-started)
 	* [ModSdk](mods-ModSdk)
 	* [Tutorial "Creating a mod"](mods-tutorial-creating-a-mod)
 * [FAQ](faq)
