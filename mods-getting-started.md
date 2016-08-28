@@ -23,7 +23,7 @@ In the project references, add the reference to:
 * Buildron.Sdk.dll
 
 #### Mod.cs
-In the root folder of your project add a class file called Mod that implements IMod inteface with the following code.
+In the root folder of your project add a class file called Mod with the following code.
 
 ```csharp
 using Buildron.Domain.Mods;
@@ -54,7 +54,7 @@ Create a subfolder called "TestMod" inside Buildron mods folder:
 * Mac: Buildron.App\Mods (the "Mods" should be inside Buildron.app. Choose "Show package contents")
 * Linux and Win: "Mods" folder should be in same folder of Buildron executable.
 
-Then copy your project assembly "TestMod.dll" from your bin/Debug folder to your "TestMod" subfolder inside Buildron mods folder. Ex.: c:\Buildron\Mods\TestMod\TestMod.dll
+Then copy your project assembly "TestMod.dll" from your bin\Debug folder to your "TestMod" subfolder inside Buildron mods folder. Ex.: c:\Buildron\Mods\TestMod\TestMod.dll
 
 Start Buildron, click on "Play" button. Now, every time a build status changed your mod will create a falling cube inside Buildron.
 
