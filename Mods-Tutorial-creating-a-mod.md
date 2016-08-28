@@ -18,7 +18,7 @@ A good pratice is organize your mod project folders in this way:
 	* Code (folder to C# class library project) 
 	* Unity (folder to Unity3d project)
 
-The name of your mod is the name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](mods-list). To our tutorial, called it "ToastyMod".
+The name of your mod is the name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](mods-mods-list). To our tutorial, called it "ToastyMod".
 
 In the properties/options of the project change the target framework to .NET 3.5 (we need be compatible with .NET version used by Unity3d)
 
