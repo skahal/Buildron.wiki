@@ -12,13 +12,13 @@ Unzip Buildron in any folder, for example: C:\Buildron.
 ## Create a C# project
 Open your IDE (Visual Studio / Xamarin Studio) and create a new C# class library project.
 
-A good pratice is organized your mod project folders in this way:
+A good pratice is organize your mod project folders in this way:
 
 * src
 	* Code (folder to C# class library project) 
 	* Unity (folder to Unity3d project)
 
-The name of your mod is name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](https://github.com/skahal/Buildron#Mods List). To our tutorial, called it "ToastyMod".
+The name of your mod is the name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](mods-list). To our tutorial, called it "ToastyMod".
 
 In the properties/options of the project change the target framework to .NET 3.5 (we need be compatible with .NET version used by Unity3d)
 
@@ -46,7 +46,7 @@ Open the references\Buildron.Mod.targets in a text editor and change the YOUR_BU
 > Now, every time you compile your C# class library the needed assemblies will be copy to your Unity project assets folder and you will can use them in your assets, like prefabs and whatever.
 
 
-> You don't need to change the other @(FilesToCopy) if you used the suggested good pratice to organized your mod project folders.
+> You don't need to change the other @(FilesToCopy) if you used the suggested good pratice to organize your mod project folders.
 
 ### References
 In the project references, add the reference to:
