@@ -1,7 +1,7 @@
 # Mods
 
 ## Getting started
-Before start this getting started, please read our [introduction](introduction) to Buildron mods.
+Before start this getting started, please read our [introduction](mods-introduction) to Buildron mods.
 
 
 ### Downloads
