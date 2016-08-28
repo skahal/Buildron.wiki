@@ -1,7 +1,7 @@
 # Mods
 
 ## Getting started
-Before start this getting started, please read our [introduction](mods-introduction) to Buildron mods.
+Before start this getting started, please read our [introduction](introduction) to Buildron mods.
 
 
 ### Downloads
@@ -60,4 +60,4 @@ Start Buildron, click on "Play" button. Now, every time a build status changed y
 
 
 ### Conclusion
-This was just a getting started to show how easy and fast you can create a mod to Buildron. If you want to build more sofisticated mods, with Unity3d assets and a faster development flow, please take a look on our tutorial ["Creating a mod"](mods-tutorial-creating-a-mod).
+This was just a getting started to show how easy and fast you can create a mod to Buildron. If you want to build more sofisticated mods, with Unity3d assets and a faster development flow, please take a look on our tutorial ["Creating a mod"](tutorial-creating-a-mod).
