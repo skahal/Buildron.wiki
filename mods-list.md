@@ -1,0 +1,15 @@
+# Mods
+
+## Mods list
+
+Bellow the list of known mods:
+
+* Classic Mods
+	* [BuildMod](https://github.com/skahal/Buildron-Classic-Mods): represents each build as part of totem.
+	* [CameraMod](https://github.com/skahal/Buildron-Classic-Mods): auto position of camera to show all builds and users.
+	* [EasterEggMod](https://github.com/skahal/Buildron-Classic-Mods): surprise.
+	* [EnvironmentMod](https://github.com/skahal/Buildron-Classic-Mods): the classic Tron style floor.
+	* [SoundMod](https://github.com/skahal/Buildron-Classic-Mods): the classic explosion sounds and allow change the sounds for each user.
+	* [UserMod](https://github.com/skahal/Buildron-Classic-Mods): each user is represented by a robot and an avatar.
+
+* [ToastyMod](https://github.com/skahal/Buildron-Mod-Samples): the Mortal Kombat "Toasty!" easter egg that can be configured to show on build success, running or failed.

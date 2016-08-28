@@ -6,16 +6,22 @@ Before start this tutorial, please read our [introduction](mods-introduction) to
 
 ### Downloads
 
-Download the Buildron for your platform (Linux, Mac or Win) and the ModSdk from our [releases page](https://github.com/skahal/Buildron/releases).
+Download Buildron for your platform (Linux, Mac or Win) and the ModSdk from our [releases page](https://github.com/skahal/Buildron/releases).
 Unzip Buildron in any folder, for example: C:\Buildron.
 
 ### Create a C# project
-Open your IDE (VS/XS) and create a new C# class library project.
+Open your IDE (Visual Studio / Xamarin Studio) and create a new C# class library project.
 
-The name of your mod is name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](https://github.com/skahal/Buildron#Mods List). 
-"
+A good pratice is organized your mod project folders in this way:
 
-In the properties/options of the project change the target framework to .NET 33d))
+* src
+	* Code (folder to C# class library project) 
+	* Unity (folder to Unity3d project)
+
+The name of your mod is name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](https://github.com/skahal/Buildron#Mods List). To our tutorial, called it "ToastyMod".
+
+In the properties/options of the project change the target framework to .NET 3.5 (we need be compatible with .NET version used by Unity3d)
+
 Save the whole solution.
 
 In the same folder where is your .sln file, create a folder called "references" and unzip the Buildron.ModSdk.zip inside it.
@@ -35,47 +41,78 @@ add the line bellow :
 
 Save the .csproj file.
 
-Open the Buildron.Mod.targets in a text editor and change the YOUR_BUILDRON_MODS_FOLDER to your Buildron "Mods" folder path. For example, if your Buildron is in folder c:\Buildron, you should replace YOUR_BUILDRON_MODS_FOLDER with c:\Buidlron\Mods.
+Open the references\Buildron.Mod.targets in a text editor and change the YOUR_BUILDRON_MODS_FOLDER to your Buildron "Mods" folder path. For example, if your Buildron is in folder c:\Buildron, you should replace YOUR_BUILDRON_MODS_FOLDER with c:\Buidlron\Mods (we recommend relative paths).
+
 > Now, every time you compile your C# class library the needed assemblies will be copy to your Unity project assets folder and you will can use them in your assets, like prefabs and whatever.
 
+
+> You don't need to change the other @(FilesToCopy) if you used the suggested good pratice to organized your mod project folders.
 
 #### References
 In the project references, add the reference to:
 	
 * UnityEngine.dll ([more about reference UnityEngine.dll](https://docs.unity3d.com/Manual/UsingDLL.html))
-	 * Mac: /Applications/Unity/Unity.app/Contents/Frameworks/Managed/
+	* Mac: /Applications/Unity/Unity.app/Contents/Frameworks/Managed/
 	* Win: C:\Program Files\Unity\Editor\Data\Managed
+
+> Copy the UnityEngine.dll to your references folder
+
 * Buildron.Sdk.dll
 * Skahal.Unity.Scripts.dll
 * Skahal.Unity.Scripts.Externals.dll
 
 #### Mod.cs
-In the root foer t add a class file called Mod that implements IMod intefa.
+In the root folder of your project add a class file called Mod that implements IMod interface.
 
-The Mod.cs Initialize method is where your mod will receive his ModContext. With ModContext you can register the mod preferences and listen a lot of Buildron's event like CIServerConnected, BuildFound, UserFound and so on. 
+```csharp
+using System;
+using Buildron.Domain.Mods;
+
+namespace ToastyMod
+{
+	public class Mod : IMod
+	{
+		public void Initialize(IModContext context)
+		{
+			throw new NotImplementedException();
+		}
+	}
+}
+```
+
+The Mod.cs Initialize method is where your mod will receive his ModContext. With ModContext you can register the mod preferences, access some Buildron features and listen a lot of events like CIServerConnected, BuildFound, UserFound and so on. 
+
+Save the project.
 
 ### Create the Unity3d project
-If your mod has assets, then  you need to create an Unity project too. If your mod has no assets, you can ignore this section. 
+> If your mod has assets, then  you need to create an Unity project too. If your mod has no assets, you can ignore this section. 
 
 Open Unity3d and create a new project with the same name you give to the c# class library project.
 
+> You need to put your Unity3d project in a different folder of your C# class library to avoid conflicts between the projects. 
+
 #### Project settings
 In Edit / Project settings / Editor
+
 * Version control mode, select "Visible Meta Files"
 * Assert serialization mode, select "Force Text"
 
+> This settings are not mandatory, but are good pratices if you want to put (I hope so!) your project in a version control system, like git.
+
+
 #### Buildron.ModSdk.Editor.dll
-There is only one .dll you should copy manually to inside your folder Assets/Scripts/references, this is Buildron.ModSdk.Editor. This is needed because in this assemblies there tools that you use only on Unity Editor and cannot be reference by your mod.
+There is only one .dll you should copy manually to inside your folder Assets/Scripts/references, this is Buildron.ModSdk.Editor. This is needed because in this assemblies there are tools that you use only on Unity Editor and cannot be reference by your mod.
 
 #### Simulator
-First of all, you need to create the simulator, access the menu "Buildron / Create simulator". With the simulator you can simulate some Buildron events.
+First of all, you need to create the simulator, in the Unity3d editor access the menu "Buildron / Create simulator". With the simulator you can simulate some Buildron events.
 
 ### Developing our ToastyMod sample
 > "Setting an example is not the main means of influencing others, it is the only means." (Albert Einstein
-![](https://raw.githubusercontent.com/skahal/Buildron-Mod-Samples/master/src/Unity/ToastyMod/Assets/Sprite.png)
-)
 
-Now that we have the C# class library project created and the Unity3d project created and configured too we'll create a mod that mimics the Mortal Kombat's Toasty easter egg, if ou don't know what I'm talking about, take a look on this video: https://youtu.be/pRcA0AZhuhs?t=1m30)
+Now that we have the C# class library project created and the Unity3d project created and configured too, we'll create a mod that mimics the Mortal Kombat's Toasty easter egg, if ou don't know what I'm talking about, take a look on this video: https://youtu.be/pRcA0AZhuhs?t=1m30)
+
+![](https://raw.githubusercontent.com/skahal/Buildron-Mod-Samples/master/src/Unity/ToastyMod/Assets/Sprite.png)
+
 
 ### Creating the prefab
 The first thing we need to do is create a prefab to hold the [Dan Forden](https://pt.wikipedia.org/wiki/Dan_Forden) photo and sound.
