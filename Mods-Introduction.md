@@ -7,7 +7,7 @@ Buildron support mods, in fact about everything you see or listen in Buildron is
 ### Where can I see some Buildron mods in action?
 Execute Buildron.
 
-You'll see a button on left-bottom corner with the text "6 mods", click on it and you'll see the list of loaded mods and the preferences of each mod.These mods are the [Buildron Classic Mods](https://github.com/skahal/Buildron-Classic-Mods).
+You'll see a button on left-bottom corner with the text "6 mods", click on it and you'll see the list of loaded mods and the preferences of each mod.
 
 Go back to main screen and hit the "Play" button.
 
