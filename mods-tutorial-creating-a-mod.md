@@ -2,32 +2,20 @@
 
 ## Tutorial "Creating a mod"
 
+Before start this tutorial, please read our [introduction](mods-introduction) to Buildron mods and try our [getting started](mods-getting-started).
 
 ### Downloads
 
 Download the Buildron for your platform (Linux, Mac or Win) and the ModSdk from our [releases page](https://github.com/skahal/Buildron/releases).
 Unzip Buildron in any folder, for example: C:\Buildron.
 
-### Where can I see some Buildron mods in action?
-Execute Buildron.
-
-You'll see a button on left-bottom corner with the text "6 mods", click on it and you'll see the list of loaded mods and the preferences of each mod.These mods are the [Buildron Classic Mods](https://github.com/skahal/Buildron-Classic-Mods).
-
-Go back to main screen and hit the "Play" button.
-
-If you don't have a CI server to connect right now, just type TEST_MODE on server IP and type anything in username and password.
-
-About everything you see after hit "Play" button are made by mods.
-
-Close Buildron.
-
 ### Create a C# project
 Open your IDE (VS/XS) and create a new C# class library project.
 
 The name of your mod is name of this project. The mod name should be unique, so see the mod list already created here: [Mods List](https://github.com/skahal/Buildron#Mods List). 
+"
 
-In the properties/options of the project change the target framework to .NET 3.5
-
+In the properties/options of the project change the target framework to .NET 33d))
 Save the whole solution.
 
 In the same folder where is your .sln file, create a folder called "references" and unzip the Buildron.ModSdk.zip inside it.
@@ -50,18 +38,19 @@ Save the .csproj file.
 Open the Buildron.Mod.targets in a text editor and change the YOUR_BUILDRON_MODS_FOLDER to your Buildron "Mods" folder path. For example, if your Buildron is in folder c:\Buildron, you should replace YOUR_BUILDRON_MODS_FOLDER with c:\Buidlron\Mods.
 > Now, every time you compile your C# class library the needed assemblies will be copy to your Unity project assets folder and you will can use them in your assets, like prefabs and whatever.
 
+
 #### References
 In the project references, add the reference to:
 	
 * UnityEngine.dll ([more about reference UnityEngine.dll](https://docs.unity3d.com/Manual/UsingDLL.html))
-	*  Mac: /Applications/Unity/Unity.app/Contents/Frameworks/Managed/
+	 * Mac: /Applications/Unity/Unity.app/Contents/Frameworks/Managed/
 	* Win: C:\Program Files\Unity\Editor\Data\Managed
 * Buildron.Sdk.dll
 * Skahal.Unity.Scripts.dll
 * Skahal.Unity.Scripts.Externals.dll
 
 #### Mod.cs
-In the root folder add a class file called Mod that implements IMod inteface.
+In the root foer t add a class file called Mod that implements IMod intefa.
 
 The Mod.cs Initialize method is where your mod will receive his ModContext. With ModContext you can register the mod preferences and listen a lot of Buildron's event like CIServerConnected, BuildFound, UserFound and so on. 
 
@@ -82,11 +71,11 @@ There is only one .dll you should copy manually to inside your folder Assets/Scr
 First of all, you need to create the simulator, access the menu "Buildron / Create simulator". With the simulator you can simulate some Buildron events.
 
 ### Developing our ToastyMod sample
-> "Setting an example is not the main means of influencing others, it is the only means." (Albert Einstein)
-
+> "Setting an example is not the main means of influencing others, it is the only means." (Albert Einstein
 ![](https://raw.githubusercontent.com/skahal/Buildron-Mod-Samples/master/src/Unity/ToastyMod/Assets/Sprite.png)
+)
 
-Now that we have the C# class library project created and the Unity3d project created and configured too we'll create a mod that mimics the Mortal Kombat's Toasty easter egg, if ou don't know what I'm talking about, take a look on this video: https://youtu.be/pRcA0AZhuhs?t=1m30s
+Now that we have the C# class library project created and the Unity3d project created and configured too we'll create a mod that mimics the Mortal Kombat's Toasty easter egg, if ou don't know what I'm talking about, take a look on this video: https://youtu.be/pRcA0AZhuhs?t=1m30)
 
 ### Creating the prefab
 The first thing we need to do is create a prefab to hold the [Dan Forden](https://pt.wikipedia.org/wiki/Dan_Forden) photo and sound.
@@ -289,9 +278,10 @@ context.BuildStatusChanged += (sender, e) =>
 In the Unity3d editor play the scene and press ctrl+e (win) or cmd+e(mac) to show simulator window. There is a second tab called "Preferences", change the values of our mod preferences and test its behaviour on simulator.
 
 #### Building the mod
-Now we need to build the mod to test it diretly on Buildron. Click in the menu "Buildron / Build mod", in the windows select for what plaftorm you want to build it. In the "Mods folder" type the folder "Mods" where is your Buildron installed, in Win should be a folder "Mods" in same place where is your "Buildron.exe" file, in Mac should be a "Mods" folder inside the Buildron.app file.
+Now we need to build the mod to test it diretly on Buildron. Click in the menu "Buildron / Build mod", in the windows select for what plaftorm you want to build it. In the "Mods folder" type the folder "Mods" where is your Buildron installed, in Win should be a folder "Mods" in same place where is your "Buildron.exe" file, in Mac should be a "Mods" folder inside the Buildron.app file."
+``
 
-#### Testing on Buildron
+### Testing on Buildron
 Open Buildron, if everything is ok you should see your mod in the mods panel, click in the mods button (left bottom corner). Open the dropdown, your mod should be there, select it, the 3 "Show on" preferences should be shown. Go back to config panel and starts Buildron. Now every a builds status changed match the ToastyMod preferences you should see the Toasty's sprite and sound.
 
 If your mod is not loaded on Buildron, then there is a problem with it, open the Buildron [log file](https://docs.unity3d.com/Manual/LogFiles.html) and look for error messages. If you need any help, [let me know](http://twitter.com/ogiacomelli).
@@ -309,4 +299,5 @@ So, your mod is ready to go. Now you need to pack it to allow Buildron users to 
 To let others Buildron's know about your mod, fork [Buildron](https://github.com/skahal/buildron/fork) and add a link to your mod repository to our [mods-support#mods-list](Mods list), then [submit a pull-request](https://github.com/skahal/buildron/pull/new/master).
 
 #### That's all folks!
-Congratulations! Now you know how to build a mod to Buildron.
+Congratulations! Now you know how to build a mod to Buildron.nct
+"tutorial """"d")
