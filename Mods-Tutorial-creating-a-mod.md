@@ -4,6 +4,8 @@
 
 Before start this tutorial, please read our [introduction](mods-introduction) to Buildron mods and try our [getting started](mods-getting-started).
 
+> If your want to skip the sections about how to setup the mod solution you follow the steps from [Starting a Buildron mod with a mod template](http://diegogiacomelli.com.br/starting-a-buildron-mod-with-a-mod-template) and jump directly to section [#Developing our ToastyMod sample](# Developing our ToastyMod sample).
+
 ## Downloads
 
 Download Buildron for your platform (Linux, Mac or Win) and the ModSdk from our [releases page](https://github.com/skahal/Buildron/releases).
