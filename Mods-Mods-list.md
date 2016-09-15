@@ -4,6 +4,7 @@
 
 Bellow the list of known mods:
 
+* [ConsoleMod](https://github.com/giacomelli/Buildron-ConsoleMod): adds a console window to Buildron and let you monitor his events.
 * Classic Mods
 	* [BuildMod](https://github.com/skahal/Buildron-Classic-Mods): represents each build as part of totem.
 	* [CameraMod](https://github.com/skahal/Buildron-Classic-Mods): auto position of camera to show all builds and users.
