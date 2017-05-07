@@ -54,7 +54,7 @@ Open the references\Buildron.Mod.targets in a text editor and change the YOUR_BU
 In the project references, add the reference to:
 	
 * UnityEngine.dll ([more about reference UnityEngine.dll](https://docs.unity3d.com/Manual/UsingDLL.html))
-	* Mac: /Applications/Unity/Unity.app/Contents/Frameworks/Managed/
+	* Mac: /Applications/Unity/Unity.app/Contents/Managed/
 	* Win: C:\Program Files\Unity\Editor\Data\Managed
 
 > Copy the UnityEngine.dll to your references folder
