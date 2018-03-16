@@ -41,4 +41,6 @@ We'd love to hear you. Please, fork it our open a issue.
 * DirectX or OpenGL
 
 ## Why I see "0 mods" running Buildron on Mac?
-With MacOS Sierra, Apple introduced a new security feature called "Gatekeeper Path Randomization", so if your running Buildron from Downloads folder it won't work. Just copy it to Applications folder.
+With MacOS Sierra, Apple introduced a new security feature called "Gatekeeper Path Randomization", if you run an app from the Downloads folder, the MacOS will copy the app into a read-only disk image and run it from there instead, so if you are running Buildron from Downloads folder it won't work, because Buildron needs to create some internal folders and files to instantiate the mods. 
+
+To solve this problem, just copy Buildron.app to Applications folder.
