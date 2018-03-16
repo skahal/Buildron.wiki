@@ -36,6 +36,11 @@ We'd love to hear you. Please, fork it our open a issue.
 * Start it (click on arrow image).
 * Enjoy it! ;)
 
+## How can I run Buildron without a CI server, just to test it?
+Just open it and type #TEST_MODE# in the first textbox, then click in the start buton (the right arrow).
+
+Buildron will use an [in-memory builds provider](https://github.com/skahal/Buildron/blob/master/src/Buildron/Assets/_Assets/Scripts/Infrastructure/BuildsProviders/Test/TestBuildsProvider.cs).
+
 ## What are the machine requirements to run Buildron? 
 * A real graphic card installed on machine
 * DirectX or OpenGL
