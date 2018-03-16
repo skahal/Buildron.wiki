@@ -39,3 +39,6 @@ We'd love to hear you. Please, fork it our open a issue.
 ## What are the machine requirements to run Buildron? 
 * A real graphic card installed on machine
 * DirectX or OpenGL
+
+## Why I see "0 mods" running Buildron on Mac?
+With MacOS Sierra, Apple introduced a new security feature called "Gatekeeper Path Randomization", so if your running Buildron from Downloads folder it won't work. Just copy it to Applications folder.
