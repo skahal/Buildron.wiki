@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 ## Can Buildron show only builds from a view using Hudson or Jenkins?
 Yes, it can. In the "Hudson/Jenkins IP" field just type more "/view/viewName" (case sensitive). So, for example, if your server has a IP 127.0.0.1 and you want to see just builds from a view named "Infrastructure", then your IP field will be: 127.0.0.1/view/Infrastructure.
 
